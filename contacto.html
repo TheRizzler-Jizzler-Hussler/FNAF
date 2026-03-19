@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario de Contacto</title>
+  <link rel="stylesheet" href="stylec.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Contacto</h2>
+    
+    <form action="https://formsubmit.co/tuemail@ejemplo.com" method="POST">
+      
+       <div class="container">
+        <section>
+            <h2> LOOOOOOORE </h2>
+            <ul>
+                <li><a href="html.html">Quien es el villano Principal?</a></li>
+                <li><a href="js.html">Que es la Mordida del 87?</a></li>
+               <li><a href="css.html">Hay diferencia entre la Mordida del 83</a></li>
+            </ul>
+        </section>
+        </div>
+
+      <div class="form-group">
+        <label for="nombre">Nombre completo</label>
+        <input 
+          type="text" 
+          id="nombre" 
+          name="nombre" 
+          placeholder="Escribe tu nombre" 
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email">Correo electrónico</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="tuemail@ejemplo.com" 
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="asunto">Asunto</label>
+        <input 
+          type="text" 
+          id="asunto" 
+          name="asunto" 
+          placeholder="¿En qué puedo ayudarte?" 
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="mensaje">Mensaje</label>
+        <textarea 
+          id="mensaje" 
+          name="mensaje" 
+          placeholder="Escribe tu mensaje aquí..." 
+          required
+        ></textarea>
+      </div>
+
+      <!-- Campo anti-spam invisible -->
+      <input type="text" name="_honey" style="display:none">
+
+      <!-- Opcional: página de gracias -->
+      <input type="hidden" name="_next" value="https://tudominio.com/gracias.html">
+
+      <button type="submit">Enviar mensaje</button>
+
+      <div class="footer-text">
+        Nos pondremos en contacto contigo pronto
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
